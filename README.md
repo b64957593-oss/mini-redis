@@ -4,6 +4,8 @@ A small Redis-compatible key-value server in pure Python (standard library only)
 It speaks the real Redis wire protocol (RESP2), so `redis-cli`, `redis-py` and other
 Redis clients can connect to it.
 
+![A real session with the bundled client: strings with expiry, counters, lists, hashes, sets, a WRONGTYPE error and a key expiring](docs/screenshot.png)
+
 ## Features
 
 - **RESP2 protocol** over TCP, with pipelining and inline (telnet-style) commands
