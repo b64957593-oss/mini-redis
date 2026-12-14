@@ -86,3 +86,7 @@ On a typical laptop it handles about 10k sequential round trips a second, and ab
 
 Pub/sub, transactions (`MULTI`/`EXEC`), sorted sets, AOF persistence, replication and
 multiple databases.
+
+## Author
+
+Made by [b64957593-oss](https://github.com/b64957593-oss).
